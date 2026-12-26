@@ -48,6 +48,8 @@ skip any.
   - [Sample questions](https://brevyn.io/sample-questions) — one per domain, with
     explanations
 
+- **[Claude Certified Architect – Foundations practice exam](https://szymonpaluch.com/claude-certified-architect-practice-exam)** — Free, unofficial single-answer practice with a study mode, timed attempts, per-question explanations and results by domain.
+
 *Building a CCA-F practice resource? Open a PR to add it here.*
 
 ## Study Guides
